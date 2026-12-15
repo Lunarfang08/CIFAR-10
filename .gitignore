@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/cifar-10-batches-py/
+checkpoints/*.pt
+results/*.csv
+results/*metrics.json
+results/*.png

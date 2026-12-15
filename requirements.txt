@@ -1,0 +1,9 @@
+# Compatible package family for the project's Python 3.11 Intel macOS baseline.
+torch==2.2.2
+torchvision==0.17.2
+numpy==1.26.4
+matplotlib==3.11.0
+scikit-learn==1.5.2
+PyYAML==6.0.2
+Pillow>=10.0,<12
+jupyterlab>=4.2,<5
